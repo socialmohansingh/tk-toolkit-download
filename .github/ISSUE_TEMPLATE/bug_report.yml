@@ -1,0 +1,47 @@
+name: Something does not work
+description: A command fails, draws something wrong, or AutoCAD shows an error.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for reporting. In AutoCAD, `TKHELP` > Issue opens this form with your versions already filled in. Please never post a licence key here."
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      description: The TK command you ran, for example TKBEAM or TKBM.
+      placeholder: TKBEAM
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: The steps you took and the answers you gave. Press F2 in AutoCAD and paste the TK messages.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: TK Toolkit version
+      placeholder: "0.8.1"
+    validations:
+      required: true
+  - type: input
+    id: autocad
+    attributes:
+      label: AutoCAD version
+      description: Type ABOUT in AutoCAD.
+      placeholder: "AutoCAD 2025"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11"
+  - type: textarea
+    id: files
+    attributes:
+      label: Pictures or a small drawing
+      description: Drag a screenshot or a small DWG here (remove anything private first).

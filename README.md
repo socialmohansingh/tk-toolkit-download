@@ -69,6 +69,12 @@ From 0.5.0 you never need to reinstall. AutoCAD looks for a new version once a d
 
 If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0 update themselves with TKUPGRADE.
 
+## Help and community
+
+- **Report a problem or suggest an idea:** [open an issue](https://github.com/socialmohansingh/tk-toolkit-download/issues/new/choose). In AutoCAD, `TKHELP` > Issue opens it with your versions filled in. Never post a licence key.
+- **Talk with other users and with us:** [the TK Toolkit community](https://www.datumly.app/tk#gossip).
+- **Licences:** https://www.datumly.app/tk#licence
+
 ## Guide
 
 [TK-Toolkit-User-Guide.pdf](TK-Toolkit-User-Guide.pdf) explains every tool. It is also inside the zip.
