@@ -38,11 +38,19 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.6.0 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.7.0 loaded". Type `TK` for the list of tools.
 
 A 7-day free trial starts on first use. To activate: `TKLICENSE` > Activate, then enter your phone number and licence key.
 
-## New in 0.6.0: quick forms
+## New in 0.7.0: change drawings, find tools, shortcuts
+
+- **TKEDIT**: pick a beam, column, slab, stair, foundation, detail, joint, junction or steel connection the toolkit drew; its form opens with the values it was drawn with, and OK redraws it in the same place.
+- **Ctrl+Shift+T** (TKFIND) finds a tool by name or by what it does.
+- **TKKEYS**: your own keyboard shortcuts, or 15 suggested ones. AutoCAD's own keys are never taken.
+
+<p><img src="media/step-edit-3.webp" alt="TKEDIT: beam B1 redrawn in place, deeper"></p>
+
+## Quick forms (0.6.0)
 
 TKBEAM, TKCOL > Detail, TKSLAB, TKSTAIR, TKFOOT, TKDETAIL, TKSTEEL and TKELEVATION show all their questions on one form: Enter or Tab moves on, Ctrl+Enter is OK, every value is checked as you type (sizes in mm, cm, m or ft-in; bars like 3-16 or 3T16; spacings like 10@150), and grades, bars and steel sections autocomplete. "Command line" still asks one question at a time.
 
@@ -50,7 +58,7 @@ TKBEAM, TKCOL > Detail, TKSLAB, TKSTAIR, TKFOOT, TKDETAIL, TKSTEEL and TKELEVATI
 
 From 0.5.0 you never need to reinstall. AutoCAD looks for a new version once a day and tells you when one is ready. Type `TKUPGRADE` to read what is new and install it, then restart AutoCAD.
 
-If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 updates itself to 0.6.0 with TKUPGRADE.
+If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0 update themselves with TKUPGRADE.
 
 ## Guide
 
@@ -58,4 +66,4 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 updates i
 
 ## Check your download
 
-TK-Toolkit-0.6.0-Windows.zip, SHA-256 `28edec428fd04b7a91545e7b924fcbcf74f9a76bfa7e55b6344ad335bcd55166`
+TK-Toolkit-0.7.0-Windows.zip, SHA-256 `6b1bde36e970e88bd9e09f878d84a0ed30e81474260bf4c84d53a872cb60efa7`
