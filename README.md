@@ -1,3 +1,5 @@
+<p><img src="media/logo.svg" width="72" alt="TK Toolkit logo"></p>
+
 # TK Toolkit for AutoCAD
 
 Drafting, structure, schedule and output tools for full AutoCAD 2024, 2025 and 2026 on Windows 10 or 11 (not AutoCAD LT, not Mac).
@@ -9,6 +11,27 @@ Drafting, structure, schedule and output tools for full AutoCAD 2024, 2025 and 2
 Full instructions, the tool list and help: **https://www.datumly.app/tk**
 
 Every version is also on the [Releases page](https://github.com/socialmohansingh/tk-toolkit-download/releases).
+
+## See it work
+
+Demo clips, a picture guide for each command, a gallery of every drawing and the full command list: **https://www.datumly.app/tk**
+
+<p><img src="media/step-beam-3.webp" alt="TKBEAM: beam B1 drawn from the plan, with the command line"></p>
+
+| | |
+|---|---|
+| <img src="media/fig-beam.webp" alt="Beam elevation and sections (TKBEAM)"> | <img src="media/fig-facade-Modern-1.webp" alt="Front elevation (TKELEVATION)"> |
+| `TKBEAM` beam elevation and sections | `TKELEVATION` front elevation from the plan |
+| <img src="media/fig-steel-endplate.webp" alt="Steel end plate connection (TKSTEEL)"> | <img src="media/fig-model-3d.webp" alt="3D model and IFC (TK3D, TKIFC)"> |
+| `TKSTEEL` steel end plate, IS 800 checks | `TK3D` / `TKIFC` 3D model and IFC4 export |
+
+These are the plugin's own output, drawn outside AutoCAD.
+
+## Shortcut sheet
+
+Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](media/TK-Toolkit-shortcuts.pdf)
+
+<p><img src="media/TK-Toolkit-shortcuts.webp" alt="TK Toolkit shortcut sheet"></p>
 
 ## Install
 
