@@ -38,15 +38,19 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.5.0 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.6.0 loaded". Type `TK` for the list of tools.
 
 A 7-day free trial starts on first use. To activate: `TKLICENSE` > Activate, then enter your phone number and licence key.
+
+## New in 0.6.0: quick forms
+
+TKBEAM, TKCOL > Detail, TKSLAB, TKSTAIR, TKFOOT, TKDETAIL, TKSTEEL and TKELEVATION show all their questions on one form: Enter or Tab moves on, Ctrl+Enter is OK, every value is checked as you type (sizes in mm, cm, m or ft-in; bars like 3-16 or 3T16; spacings like 10@150), and grades, bars and steel sections autocomplete. "Command line" still asks one question at a time.
 
 ## Updates
 
 From 0.5.0 you never need to reinstall. AutoCAD looks for a new version once a day and tells you when one is ready. Type `TKUPGRADE` to read what is new and install it, then restart AutoCAD.
 
-If you have 0.4.0 or older, install the latest zip by hand once.
+If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 updates itself to 0.6.0 with TKUPGRADE.
 
 ## Guide
 
@@ -54,4 +58,4 @@ If you have 0.4.0 or older, install the latest zip by hand once.
 
 ## Check your download
 
-TK-Toolkit-0.5.0-Windows.zip, SHA-256 `fa155e8c13d4ccf9f8fb8311ff47ab97145f87b39f5f8528c32074a779cc186d`
+TK-Toolkit-0.6.0-Windows.zip, SHA-256 `28edec428fd04b7a91545e7b924fcbcf74f9a76bfa7e55b6344ad335bcd55166`
