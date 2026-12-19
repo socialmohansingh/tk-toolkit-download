@@ -38,7 +38,7 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.10.0 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.11.0 loaded". Type `TK` for the list of tools.
 
 A 7-day free trial starts on first use. Then:
 
@@ -48,7 +48,17 @@ A 7-day free trial starts on first use. Then:
 - **Request**: `TKLICENSE` > Request, or the form at https://www.datumly.app/plugins/tk.
 - **Activate a key**: `TKLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
 
-## New in 0.10.0: Ask AI
+## New in 0.11.0: right sizes in feet-and-inch drawings, AI that asks
+
+- **Fixed:** in feet-and-inch (and metre) drawings, text and dimensions came out far too large and piled on top of each other. Text now follows each drawing's unit, dimensions show feet and inches (8'-9 1/2"), and your drawing's own dimension style is used when it has one.
+- **Fixed:** m², °, Ø and dashes showed as "?" in the usual SHX fonts.
+- `TKDIM`: a piece narrower than its text (a 1'-2" pier between windows) gets its text lifted clear of its neighbours.
+- `TKGRID` takes spacings with units (13'6", 4m) and offers a feet-and-inch grid in inch drawings.
+- `TKASK` asks for anything still needed before the form opens; `TKSMARTDRAW` > Explain puts the drawing check in plain words; `TKBOQ` writes specification-style descriptions with AI.
+
+If an earlier version drew oversized dimensions in your drawing, erase them (layer TK-DIM) before running `TKDIM` again: it skips pieces that are already dimensioned.
+
+## 0.10.0: Ask AI
 
 `TKASK`: say what to draw in plain words ("beam B3 230 x 450, spans 4.2 and 3.6 m, M25"); the right tool opens with its form filled in. Check every value and press OK. AI works through your Datumly account: each request uses your firm's AI calls for the month, or your Datumly AI credits. `TKVALIDATE` marks AI-filled values until you confirm them.
 
@@ -102,4 +112,4 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0
 
 ## Check your download
 
-TK-Toolkit-0.10.0-Windows.zip, SHA-256 `e25fc79ae790ae9edd123bfc5f9604d7f88ab15487cba3193e363fd2f0502ca9`
+TK-Toolkit-0.11.0-Windows.zip, SHA-256 `6a7c36520b0e0314d99a5fb730ddfdf46b00bfec815a1a9448ebd93f6d24055d`
