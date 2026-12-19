@@ -2,7 +2,7 @@
 
 # TK Toolkit for AutoCAD
 
-Drafting, structure, schedule and output tools for full AutoCAD 2024, 2025 and 2026 on Windows 10 or 11 (not AutoCAD LT, not Mac).
+Drafting, structure, schedule and output tools for full AutoCAD 2023, 2024, 2025 and 2026 on Windows 10 or 11 (not AutoCAD LT, not Mac).
 
 ## Download
 
@@ -38,7 +38,7 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.8.2 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.9.1 loaded". Type `TK` for the list of tools.
 
 A 7-day free trial starts on first use. Then:
 
@@ -48,7 +48,15 @@ A 7-day free trial starts on first use. Then:
 - **Request**: `TKLICENSE` > Request, or the form at https://www.datumly.app/plugins/tk.
 - **Activate a key**: `TKLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
 
-## New in 0.8.2: six months with Gossip Buzz, free for Datumly firms
+## New in 0.9.1: AutoCAD 2023
+
+The same download now works in AutoCAD 2023, 2024, 2025 and 2026.
+
+## 0.9.0: Send to Datumly
+
+`TKSEND` puts the PDFs TKPLOT made into a Datumly project as drawings, the bar bending schedule and BOQ as files, and the BOQ lines into the project's draft BOQ. `TKSEND` > Connect links the PC with a code you allow on www.datumly.app (no password in AutoCAD).
+
+## 0.8.2: six months with Gossip Buzz, free for Datumly firms
 
 Gossip Buzz now gives six months free. Members of active Datumly firms who also use Gossip Buzz get TK Toolkit free. The page moved to https://www.datumly.app/plugins/tk (the old address still works).
 
@@ -90,4 +98,4 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0
 
 ## Check your download
 
-TK-Toolkit-0.8.2-Windows.zip, SHA-256 `d042f29dff7ae5720f2faec4bd2725744de667b52a23a0e75b950dd7e61280fd`
+TK-Toolkit-0.9.1-Windows.zip, SHA-256 `d53c79c9a8e57b889fe5addfee06ad6bda31f96376497e05b28210938970ab8d`
