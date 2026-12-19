@@ -6,6 +6,8 @@ Drafting, structure, schedule and output tools for full AutoCAD 2024, 2025 and 2
 
 **[Download the latest version (Windows zip)](https://www.datumly.app/tk/latest)**
 
+Full instructions, the tool list and help: **https://www.datumly.app/tk**
+
 Every version is also on the [Releases page](https://github.com/socialmohansingh/tk-toolkit-download/releases).
 
 ## Install
