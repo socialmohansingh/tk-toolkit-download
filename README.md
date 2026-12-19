@@ -38,16 +38,20 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.8.0 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.8.1 loaded". Type `TK` for the list of tools.
 
 A 7-day free trial starts on first use. Then:
 
-- **A year free with Gossip Buzz**: `TKLICENSE` > Gossip, type the phone number of your Gossip Buzz account and the code that arrives in the app (or get the key at https://www.datumly.app/tk). Once per phone number and per PC.
+- **A year free with Gossip Buzz** (get the app on [Google Play](https://play.google.com/store/apps/details?id=com.gosip.mobile) or the [App Store](https://apps.apple.com/us/app/gossip-buzz/id6762441871)): `TKLICENSE` > Gossip, type the phone number of your Gossip Buzz account and the code that arrives in the app (or get the key at https://www.datumly.app/tk). Once per phone number and per PC.
 - **Buy**: https://www.datumly.app/tk (sign in to Datumly, pay by card; the key is emailed).
 - **Request**: `TKLICENSE` > Request, or the form at https://www.datumly.app/tk.
 - **Activate a key**: `TKLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
 
-## New in 0.8.0: a year free with Gossip Buzz, buy, request
+## New in 0.8.1: help and community
+
+`TKHELP` opens the problem form here with your TK Toolkit, AutoCAD and Windows versions filled in, or the community.
+
+## 0.8.0: a year free with Gossip Buzz, buy, request
 
 One licence is one person (a phone number) on one PC. `TKLICENSE` > Gossip gives a year free to Gossip Buzz users; Buy and Request are one click away.
 
@@ -72,7 +76,7 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0
 ## Help and community
 
 - **Report a problem or suggest an idea:** [open an issue](https://github.com/socialmohansingh/tk-toolkit-download/issues/new/choose). In AutoCAD, `TKHELP` > Issue opens it with your versions filled in. Never post a licence key.
-- **Talk with other users and with us:** [the TK Toolkit community](https://www.datumly.app/tk#gossip).
+- **Talk with other users and with us:** the TK Toolkit community in the Gossip Buzz app ([Google Play](https://play.google.com/store/apps/details?id=com.gosip.mobile), [App Store](https://apps.apple.com/us/app/gossip-buzz/id6762441871)); details at https://www.datumly.app/tk#gossip.
 - **Licences:** https://www.datumly.app/tk#licence
 
 ## Guide
@@ -81,4 +85,4 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0
 
 ## Check your download
 
-TK-Toolkit-0.8.0-Windows.zip, SHA-256 `5c3baacfafd9993ad08c422a037cf4905885d7fb6abe3a3e285c1caf9002d70b`
+TK-Toolkit-0.8.1-Windows.zip, SHA-256 `541a8880252050db45dd3f59cc220f5fd4154d8febbf9bb367a2e5bc5ff0e612`
