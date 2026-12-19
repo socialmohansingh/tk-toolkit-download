@@ -38,7 +38,7 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.9.1 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.10.0 loaded". Type `TK` for the list of tools.
 
 A 7-day free trial starts on first use. Then:
 
@@ -48,7 +48,11 @@ A 7-day free trial starts on first use. Then:
 - **Request**: `TKLICENSE` > Request, or the form at https://www.datumly.app/plugins/tk.
 - **Activate a key**: `TKLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
 
-## New in 0.9.1: AutoCAD 2023
+## New in 0.10.0: Ask AI
+
+`TKASK`: say what to draw in plain words ("beam B3 230 x 450, spans 4.2 and 3.6 m, M25"); the right tool opens with its form filled in. Check every value and press OK. AI works through your Datumly account: each request uses your firm's AI calls for the month, or your Datumly AI credits. `TKVALIDATE` marks AI-filled values until you confirm them.
+
+## 0.9.1: AutoCAD 2023
 
 The same download now works in AutoCAD 2023, 2024, 2025 and 2026.
 
@@ -98,4 +102,4 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0
 
 ## Check your download
 
-TK-Toolkit-0.9.1-Windows.zip, SHA-256 `d53c79c9a8e57b889fe5addfee06ad6bda31f96376497e05b28210938970ab8d`
+TK-Toolkit-0.10.0-Windows.zip, SHA-256 `e25fc79ae790ae9edd123bfc5f9604d7f88ab15487cba3193e363fd2f0502ca9`
