@@ -38,11 +38,20 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.7.0 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.8.0 loaded". Type `TK` for the list of tools.
 
-A 7-day free trial starts on first use. To activate: `TKLICENSE` > Activate, then enter your phone number and licence key.
+A 7-day free trial starts on first use. Then:
 
-## New in 0.7.0: change drawings, find tools, shortcuts
+- **A year free with Gossip Buzz**: `TKLICENSE` > Gossip, type the phone number of your Gossip Buzz account and the code that arrives in the app (or get the key at https://www.datumly.app/tk). Once per phone number and per PC.
+- **Buy**: https://www.datumly.app/tk (sign in to Datumly, pay by card; the key is emailed).
+- **Request**: `TKLICENSE` > Request, or the form at https://www.datumly.app/tk.
+- **Activate a key**: `TKLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
+
+## New in 0.8.0: a year free with Gossip Buzz, buy, request
+
+One licence is one person (a phone number) on one PC. `TKLICENSE` > Gossip gives a year free to Gossip Buzz users; Buy and Request are one click away.
+
+## 0.7.0: change drawings, find tools, shortcuts
 
 - **TKEDIT**: pick a beam, column, slab, stair, foundation, detail, joint, junction or steel connection the toolkit drew; its form opens with the values it was drawn with, and OK redraws it in the same place.
 - **Ctrl+Shift+T** (TKFIND) finds a tool by name or by what it does.
@@ -66,4 +75,4 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0
 
 ## Check your download
 
-TK-Toolkit-0.7.0-Windows.zip, SHA-256 `6b1bde36e970e88bd9e09f878d84a0ed30e81474260bf4c84d53a872cb60efa7`
+TK-Toolkit-0.8.0-Windows.zip, SHA-256 `5c3baacfafd9993ad08c422a037cf4905885d7fb6abe3a3e285c1caf9002d70b`
