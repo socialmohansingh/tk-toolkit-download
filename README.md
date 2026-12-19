@@ -38,7 +38,7 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.11.1 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.11.2 loaded". Type `TK` for the list of tools.
 
 A 7-day free trial starts on first use. Then:
 
@@ -48,7 +48,13 @@ A 7-day free trial starts on first use. Then:
 - **Request**: `TKLICENSE` > Request, or the form at https://www.datumly.app/plugins/tk.
 - **Activate a key**: `TKLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
 
-## New in 0.11.1
+## New in 0.11.2
+
+- **Fixed:** `TKDIM`'s dimension strings ran through the grid bubbles. They now sit inside the bubbles, or beyond them when the bubbles are close; `TKGRID` leaves room for three strings.
+- The full demo on the [download page](https://www.datumly.app/plugins/tk#demos) now walks through every tool in drawing order (about four minutes, narrated), with new clips for `TKDIM` and `TKASK`.
+- The user guide puts the drawing first: the tools, your drawing's unit, plans, elevations, structure, details, schedules and sheets, then install and licence.
+
+## 0.11.1
 
 - **Fixed:** in feet-and-inch drawings, `TKCOL` and `TKFOOTING` offered a 300" column by default; they now offer the same size in the drawing's unit.
 - In a feet-and-inch drawing, sizes are always typed and shown in feet and inches (a bare number is inches); units can still be typed (900mm, 3'6").
@@ -118,4 +124,4 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0
 
 ## Check your download
 
-TK-Toolkit-0.11.1-Windows.zip, SHA-256 `b7e2b789904d1a9d1d41a78dd9215530449b35cd86ab999dca7e1bc35bf0e6c2`
+TK-Toolkit-0.11.2-Windows.zip, SHA-256 `6e749d04e7a3ba14d8fb84099f7ff1a7ef3e4ae77ea1bbaa02f46edb1afc0507`
