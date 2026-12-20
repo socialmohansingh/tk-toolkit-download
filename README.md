@@ -38,7 +38,7 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.11.2 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.12.0 loaded". Type `TK` for the list of tools.
 
 A 7-day free trial starts on first use. Then:
 
@@ -48,7 +48,13 @@ A 7-day free trial starts on first use. Then:
 - **Request**: `TKLICENSE` > Request, or the form at https://www.datumly.app/plugins/tk.
 - **Activate a key**: `TKLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
 
-## New in 0.11.2
+## New in 0.12.0
+
+- **AI chat beside the drawing** (`TKCHAT`, or `TKCT`): talk, type or attach a sketch, and TK draws and changes things as you go, using its own tools ("beam on grid 2, 230 x 450, two spans", then "make B1 300 deep"). One Undo takes back each answer; each drawing keeps its own conversation on your PC.
+- **Speak** instead of typing (English or Nepali), and **attach** pictures, PDFs or CSV files.
+- Paid from your firm's AI calls, then your Datumly AI credits, **by the size of each message**: a short question costs about 1 credit, long replies, long conversations and big attachments more. Every answer shows what it cost and what is left. AI works through your Datumly account (`TKSEND` > Connect).
+
+## 0.11.2
 
 - **Fixed:** `TKDIM`'s dimension strings ran through the grid bubbles. They now sit inside the bubbles, or beyond them when the bubbles are close; `TKGRID` leaves room for three strings.
 - The full demo on the [download page](https://www.datumly.app/plugins/tk#demos) now walks through every tool in drawing order (about four minutes, narrated), with new clips for `TKDIM` and `TKASK`.
@@ -124,4 +130,4 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0
 
 ## Check your download
 
-TK-Toolkit-0.11.2-Windows.zip, SHA-256 `6e749d04e7a3ba14d8fb84099f7ff1a7ef3e4ae77ea1bbaa02f46edb1afc0507`
+TK-Toolkit-0.12.0-Windows.zip, SHA-256 `7b42efc3f291735e1cfce98e8e7981b34683d900a8984c9e34a76283c8b22111`
