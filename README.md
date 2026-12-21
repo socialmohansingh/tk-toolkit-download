@@ -43,7 +43,6 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 A 7-day free trial starts on first use. Then:
 
 - **6 months free with Gossip Buzz** (get the app on [Google Play](https://play.google.com/store/apps/details?id=com.gosip.mobile) or the [App Store](https://apps.apple.com/us/app/gossip-buzz/id6762441871)): `TKLICENSE` > Gossip, type the phone number of your Gossip Buzz account and the code that arrives in the app (or get the key at https://www.datumly.app/plugins/tk). Once per phone number and per PC.
-- **Free for Datumly firm members**: members of an active Datumly firm who use Gossip Buzz take a free key at https://www.datumly.app/plugins/tk (sign in).
 - **Buy**: https://www.datumly.app/plugins/tk (sign in to Datumly, USD 49 a year, half price once you connect Gossip Buzz; the key is emailed).
 - **Request**: `TKLICENSE` > Request, or the form at https://www.datumly.app/plugins/tk.
 - **Activate a key**: `TKLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
@@ -51,7 +50,7 @@ A 7-day free trial starts on first use. Then:
 ## New in 0.12.0
 
 - **AI chat beside the drawing** (`TKCHAT`, or `TKCT`): talk, type or attach a sketch, and TK draws and changes things as you go, using its own tools ("beam on grid 2, 230 x 450, two spans", then "make B1 300 deep"). One Undo takes back each answer; each drawing keeps its own conversation on your PC.
-- **Speak** instead of typing (English or Nepali), and **attach** pictures, PDFs or CSV files.
+- **Speak** instead of typing (English or Nepali), and **attach** pictures or CSV files.
 - Paid from your firm's AI calls, then your Datumly AI credits, **by the size of each message**: a short question costs about 1 credit, long replies, long conversations and big attachments more. Every answer shows what it cost and what is left. AI works through your Datumly account (`TKSEND` > Connect).
 
 ## 0.11.2
