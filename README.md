@@ -38,7 +38,7 @@ Every command and its short name on one A4 page: [TK-Toolkit-shortcuts.pdf](medi
 1. Extract the whole zip to a folder.
 2. Close AutoCAD.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.12.0 loaded". Type `TK` for the list of tools.
+4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "TK Toolkit 0.12.1 loaded". Type `TK` for the list of tools.
 
 A 7-day free trial starts on first use. Then:
 
@@ -47,7 +47,14 @@ A 7-day free trial starts on first use. Then:
 - **Request**: `TKLICENSE` > Request, or the form at https://www.datumly.app/plugins/tk.
 - **Activate a key**: `TKLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
 
-## New in 0.12.0
+## New in 0.12.1
+
+- **Fixed:** the AI (`TKCHAT` and `TKASK`) could not fill in bars and links, so the form always opened for them. "3-16 bottom, links 8@100" is now drawn as said. Bars the AI filled in are marked "from ai", and `TKVALIDATE` asks you to confirm them.
+- The AI chat knows each member's concrete, formwork and steel: ask "how much steel is in B1?".
+- Attachments are pictures and CSV or text files, up to 6 pictures a message. 0.12.0 also offered PDF files, but the AI cannot read them: attach a screenshot of the page.
+- The chat says when a tool changed nothing, very long conversations keep working, and a second recording is no longer cut short.
+
+## 0.12.0
 
 - **AI chat beside the drawing** (`TKCHAT`, or `TKCT`): talk, type or attach a sketch, and TK draws and changes things as you go, using its own tools ("beam on grid 2, 230 x 450, two spans", then "make B1 300 deep"). One Undo takes back each answer; each drawing keeps its own conversation on your PC.
 - **Speak** instead of typing (English or Nepali), and **attach** pictures or CSV files.
@@ -129,4 +136,4 @@ If you have 0.4.0 or older, install the latest zip by hand once. 0.5.0 and 0.6.0
 
 ## Check your download
 
-TK-Toolkit-0.12.0-Windows.zip, SHA-256 `7b42efc3f291735e1cfce98e8e7981b34683d900a8984c9e34a76283c8b22111`
+TK-Toolkit-0.12.1-Windows.zip, SHA-256 `91555e7f7f8f49868c907010e81c38dba588cc30387864d86d3c103c6471170d`
