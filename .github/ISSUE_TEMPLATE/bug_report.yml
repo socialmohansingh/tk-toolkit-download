@@ -4,27 +4,27 @@ labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: "Thank you for reporting. In AutoCAD, `TKHELP` > Issue opens this form with your versions already filled in. Please never post a licence key here."
+      value: "Thank you for reporting. In AutoCAD, `ALHELP` > Issue opens this form with your versions already filled in. Please never post a licence key here."
   - type: input
     id: command
     attributes:
       label: Command
-      description: The TK command you ran, for example TKBEAM or TKBM.
-      placeholder: TKBEAM
+      description: The command you ran, for example ALBEAM or ALBM.
+      placeholder: ALBEAM
     validations:
       required: true
   - type: textarea
     id: what
     attributes:
       label: What happened, and what you expected
-      description: The steps you took and the answers you gave. Press F2 in AutoCAD and paste the TK messages.
+      description: The steps you took and the answers you gave. Press F2 in AutoCAD and paste the AL messages.
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: TK Toolkit version
-      placeholder: "0.8.1"
+      label: AL Toolkit version
+      placeholder: "0.15.0"
     validations:
       required: true
   - type: input

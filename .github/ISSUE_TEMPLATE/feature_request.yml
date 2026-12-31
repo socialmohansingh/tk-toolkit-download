@@ -1,5 +1,5 @@
 name: An idea or a missing tool
-description: Something TK Toolkit should draw, check or make easier.
+description: Something AL Toolkit should draw, check or make easier.
 labels: ["idea"]
 body:
   - type: textarea
@@ -17,5 +17,5 @@ body:
   - type: input
     id: version
     attributes:
-      label: TK Toolkit version
-      placeholder: "0.8.1"
+      label: AL Toolkit version
+      placeholder: "0.15.0"
