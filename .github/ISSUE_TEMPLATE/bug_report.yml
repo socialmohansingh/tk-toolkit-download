@@ -1,10 +1,10 @@
 name: Something does not work
-description: A command fails, draws something wrong, or AutoCAD shows an error.
+description: A command fails, draws something wrong, or your CAD program shows an error.
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: "Thank you for reporting. In AutoCAD, `ALHELP` > Issue opens this form with your versions already filled in. Please never post a licence key here."
+      value: "Thank you for reporting. In your CAD program, `ALHELP` > Issue opens this form with your versions already filled in. Please never post a licence key here."
   - type: input
     id: command
     attributes:
@@ -17,7 +17,7 @@ body:
     id: what
     attributes:
       label: What happened, and what you expected
-      description: The steps you took and the answers you gave. Press F2 in AutoCAD and paste the AL messages.
+      description: The steps you took and the answers you gave. Press F2 in your CAD program and paste the AL messages.
     validations:
       required: true
   - type: input
@@ -30,9 +30,9 @@ body:
   - type: input
     id: autocad
     attributes:
-      label: AutoCAD version
-      description: Type ABOUT in AutoCAD.
-      placeholder: "AutoCAD 2025"
+      label: CAD version
+      description: Type ABOUT in your CAD program.
+      placeholder: "2025"
     validations:
       required: true
   - type: input

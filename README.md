@@ -1,18 +1,18 @@
 <p><img src="media/logo.svg" width="72" alt="AL Toolkit logo"></p>
 
-# AL Toolkit for AutoCAD
+# AL Toolkit
 
-Building, structure, road and bridge drawings, schedules and PDF sets for full AutoCAD 2023, 2024, 2025, 2026 and 2027 on Windows 10 or 11 (not AutoCAD LT, not Mac). It was called TK Toolkit until version 0.14; the old commands still work.
+Building, structure, road and bridge drawings, schedules and PDF sets for Autodesk's full drawing program, 2023 to 2027, on Windows 10 or 11 (not its LT edition, not Mac). It was called TK Toolkit until version 0.14; the old commands still work.
 
-> **This is a beta.** AL Toolkit is built for AutoCAD 2023 to 2027, but it has not been tested inside AutoCAD yet. Its calculations and drawings are tested outside AutoCAD. Try it on a copy of your drawing first, and have an engineer check what it draws.
+> **This is a beta.** AL Toolkit is built for CAD versions 2023 to 2027, but it has not been tested inside a real CAD program yet. Its calculations and drawings are tested outside it. Try it on a copy of your drawing first, and have an engineer check what it draws.
 
 ## Download
 
-**[Download the latest version (Windows zip)](https://www.datumly.app/plugins/tk/latest)**
+**[Download the latest version (Windows zip)](https://www.datumly.app/plugins/al/latest)**
 
-Full instructions, films, the tool list and help: **https://www.datumly.app/plugins/tk**
+Full instructions, films, the tool list and help: **https://www.datumly.app/plugins/al**
 
-The zip is also on the [Releases page](https://github.com/socialmohansingh/tk-toolkit-download/releases).
+The zip is also on the [Releases page](https://github.com/socialmohansingh/al-toolkit-download/releases).
 
 ## See it work
 
@@ -27,7 +27,14 @@ The zip is also on the [Releases page](https://github.com/socialmohansingh/tk-to
 | <img src="media/fig-next-road.webp" alt="Road centre line (ALROAD)"> | <img src="media/fig-next-culvert.webp" alt="Slab culvert section (ALCULVERT)"> |
 | `ALROAD` road centre line (preview) | `ALCULVERT` slab culvert (preview) |
 
-These are the plugin's own output, drawn outside AutoCAD. Narrated films, a picture guide for each command and a gallery are on the [download page](https://www.datumly.app/plugins/tk).
+These are the plugin's own output, drawn outside a CAD program. Narrated films, a picture guide for each command and a gallery are on the [download page](https://www.datumly.app/plugins/al).
+
+## New in 0.16.0
+
+- `ALQUICK`: one letter, then a click. W is a window, D a door, S stairs, C a column; K names a kitchen, B a bedroom and so on; X takes away.
+- Doors and windows follow the usual practice: the plan shows only the mark (D1, W1, V1), and the opening schedule says the size and how many. `ALOPENLIST` draws the schedule and keeps it up to date.
+- The sizes of doors and windows are hidden on the plan at first, because the schedule gives them. `ALOPENSIZE` shows or hides them.
+- The page of the toolkit is now www.datumly.app/plugins/al. The old address still works.
 
 ## New in 0.15.0
 
@@ -37,25 +44,25 @@ These are the plugin's own output, drawn outside AutoCAD. Narrated films, a pict
 - `ALHOUSE` makes a first layout of a house from the plot and the rooms: plans, four side views, building rules and a rough cost. It is a concept to talk about, not a design.
 - Columns and walls on a grid: `ALGRID` asks for both. `ALGRIDCOL` puts a column on every free crossing; `ALGRIDWALL` draws walls along the outside lines or all of them, from column to column.
 
-Since 0.12.1 there were also AutoCAD 2027 (0.13.0), and a check before `AL3D` and `ALIFC` that says what the drawing still needs, with a plan of its own for every floor (0.14.0). [Notes of every version](https://www.datumly.app/plugins/tk#updates).
+Since 0.12.1 the 2027 version was added too (0.13.0), and a check before `AL3D` and `ALIFC` that says what the drawing still needs, with a plan of its own for every floor (0.14.0). [Notes of every version](https://www.datumly.app/plugins/al#updates).
 
 ## Install
 
 1. Extract the whole zip to a folder.
-2. Close AutoCAD.
+2. Close your CAD program.
 3. Double-click `install.bat`. If Windows shows "Windows protected your PC", choose More info > Run anyway.
-4. Start AutoCAD. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "AL Toolkit 0.15.0 loaded". Type `ALMENU` for the list of tools.
+4. Start your CAD program. If it asks whether to load TKToolkit.dll, choose Always Load. The command line shows "AL Toolkit 0.16.0 loaded". Type `ALMENU` for the list of tools.
 
 A 7-day free trial starts on first use. Then:
 
-- **6 months free with Gossip Buzz** (get the app on [Google Play](https://play.google.com/store/apps/details?id=com.gosip.mobile) or the [App Store](https://apps.apple.com/us/app/gossip-buzz/id6762441871)): `ALLICENSE` > Gossip, type the phone number of your Gossip Buzz account and the code that arrives in the app (or get the key at https://www.datumly.app/plugins/tk). Once per phone number and per PC.
-- **Buy**: https://www.datumly.app/plugins/tk (sign in to Datumly, USD 49 a year, half price once you connect Gossip Buzz; the key is emailed).
-- **Request**: `ALLICENSE` > Request, or the form at https://www.datumly.app/plugins/tk.
+- **6 months free with Gossip Buzz** (get the app on [Google Play](https://play.google.com/store/apps/details?id=com.gosip.mobile) or the [App Store](https://apps.apple.com/us/app/gossip-buzz/id6762441871)): `ALLICENSE` > Gossip, type the phone number of your Gossip Buzz account and the code that arrives in the app (or get the key at https://www.datumly.app/plugins/al). Once per phone number and per PC.
+- **Buy**: https://www.datumly.app/plugins/al (sign in to Datumly, USD 49 a year, half price once you connect Gossip Buzz; the key is emailed).
+- **Request**: `ALLICENSE` > Request, or the form at https://www.datumly.app/plugins/al.
 - **Activate a key**: `ALLICENSE` > Activate, your phone number and the key. One licence is one person on one PC.
 
 ## Updates
 
-From 0.5.0 you never need to reinstall. AutoCAD looks for a new version once a day and tells you when one is ready. Type `ALUPGRADE` (`TKUPGRADE` before 0.15) to read what is new and install it, then restart AutoCAD. If you have 0.4.0 or older, install the latest zip by hand once.
+From 0.5.0 you never need to reinstall. Your CAD program looks for a new version once a day and tells you when one is ready. Type `ALUPGRADE` (`TKUPGRADE` before 0.15) to read what is new and install it, then restart your CAD program. If you have 0.4.0 or older, install the latest zip by hand once.
 
 ## Shortcuts and guide
 
@@ -66,12 +73,12 @@ From 0.5.0 you never need to reinstall. AutoCAD looks for a new version once a d
 
 ## Help and community
 
-- **Report a problem or suggest an idea:** [open an issue](https://github.com/socialmohansingh/tk-toolkit-download/issues/new/choose). In AutoCAD, `ALHELP` > Issue opens it with your versions filled in. Never post a licence key.
-- **Talk with other users and with us:** the AL Toolkit community in the Gossip Buzz app ([Google Play](https://play.google.com/store/apps/details?id=com.gosip.mobile), [App Store](https://apps.apple.com/us/app/gossip-buzz/id6762441871)); details at https://www.datumly.app/plugins/tk#gossip.
-- **Licences:** https://www.datumly.app/plugins/tk#licence
+- **Report a problem or suggest an idea:** [open an issue](https://github.com/socialmohansingh/al-toolkit-download/issues/new/choose). In your CAD program, `ALHELP` > Issue opens it with your versions filled in. Never post a licence key.
+- **Talk with other users and with us:** the AL Toolkit community in the Gossip Buzz app ([Google Play](https://play.google.com/store/apps/details?id=com.gosip.mobile), [App Store](https://apps.apple.com/us/app/gossip-buzz/id6762441871)); details at https://www.datumly.app/plugins/al#gossip.
+- **Licences:** https://www.datumly.app/plugins/al#licence
 
 ## Check your download
 
 AL-Toolkit-0.15.0-Windows.zip, SHA-256 `38077096720853f89b12dba6d649e2453450cfe58bb13d24d878e402c9766b42`
 
-AutoCAD is a trademark of Autodesk, Inc.; AL Toolkit is not made or endorsed by Autodesk.
+AL Toolkit is an independent product of Datumly, not made or endorsed by Autodesk.
